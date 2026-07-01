@@ -1,0 +1,18 @@
+CREATE TABLE users(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+name TEXT,
+email TEXT,
+password TEXT
+);
+
+CREATE TABLE candidates(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+candidate_name TEXT,
+party TEXT
+);
+
+CREATE TABLE votes(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+user_id INTEGER,
+candidate_id INTEGER
+);
